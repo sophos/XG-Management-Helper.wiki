@@ -1,5 +1,5 @@
 # File Menu
-* [Import Firewall List](Menu-Options/file-import)
+* [Import Firewall List](Menu-Options/file-import/)
 * [Backup Application Key](Menu-Options/file-backupKey)
 * [Exit](Menu-Options/file-exit)
 # Edit Menu
