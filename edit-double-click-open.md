@@ -1,0 +1,1 @@
+When double-clicking on a firewall in the main firewalls list, if this option is enabled, a browser window will be opened, directing to the firewall webadmin login page, and the stored "admin" password will be copied to the clipboard, for convenience. To login as "admin" the user will need to enter admin in the username field, and paste the saved password in the password field. 
