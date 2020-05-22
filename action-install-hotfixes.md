@@ -1,0 +1,1 @@
+This action will tell a firewall to check for available hotfixes, and install them if available. It will only return success on the command running successfully. It does not indicate whether any hotfixes were available, downloaded, or installed. Checking the version at a later time will indicate if any hotfixes may have been installed. 
