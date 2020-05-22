@@ -1,0 +1,1 @@
+When enabled, the application will automatically perform a status check every five minutes, on all listed firewalls.
