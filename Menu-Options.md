@@ -36,7 +36,7 @@
   * [Check Status](action-password-reset-popup-check)
   * [Disable Pop-Up](action-password-reset-popup-disable)
 
-#Help
+# Help
 * [Documentation](help-documentation)
 * [Check for Update](help-update)
 * [Report an Issue](help-report-issue)
