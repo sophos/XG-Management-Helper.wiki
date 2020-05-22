@@ -1,0 +1,3 @@
+This option will prompt users to add new firewalls to the application. The Hostname/IP Address field is the only mandatory field, though a correct password is required, either in the SSH Password field, or in the Common Shell Password field, to perform actions against the firewall.
+
+To add multiple firewalls in a row, check the Add Another box before clicking Add. This will save the new firewall, and open a new add firewall dialog. This will continue until the box is un-checked, or the user hits Cancel.
