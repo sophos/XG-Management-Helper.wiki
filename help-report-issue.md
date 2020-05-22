@@ -1,0 +1,1 @@
+If an issue is found with this application, it may be reported in the Issues section of this Github repository. This option will direct the user there. 
