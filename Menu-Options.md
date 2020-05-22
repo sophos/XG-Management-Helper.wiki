@@ -11,9 +11,11 @@
   * [Edit Firewall Settings](edit-double-click-edit)
 * [Auto-Check Status](edit-auto-check)
 * [Delete Selected](edit-delete-selected)
+
 # View Menu
 * [Password Change Logs](view-password-change-logs)
 * [Application Logs](view-application-logs)
+
 # Action Menu
 * [Status Check](action-status-check)
 * [Install Any Available Hotfixes](action-install-hotfixes)
@@ -33,6 +35,7 @@
 * Manditory Password Reset
   * [Check Status](action-password-reset-popup-check)
   * [Disable Pop-Up](action-password-reset-popup-disable)
+
 #Help
 * [Documentation](help-documentation)
 * [Check for Update](help-update)
