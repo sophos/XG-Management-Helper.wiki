@@ -1,0 +1,1 @@
+When double-clicking on a firewall in the main firewalls list, if this option is enabled, the firewall edit page will be shown. 
