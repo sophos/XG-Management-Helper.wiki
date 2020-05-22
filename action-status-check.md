@@ -1,0 +1,1 @@
+Status Check logs into any chosen firewalls, and on successful login, returns the current model, firmware version, and system load. this information is displayed on the main firewalls list, and the last response column indicates how old the information may be. this info is also updated on every action performed on a firewall. 
