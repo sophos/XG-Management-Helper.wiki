@@ -1,1 +1,3 @@
 When registering firewalls to Sophos Central, the application will need valid Sophos Central user credentials with permission to register firewalls to Sophos Central.This must be a local Central account, and will not work for Azure AD users. 
+
+If credentials are not set, you will be prompted to enter them the first time they are needed. If you wish the application to forget credentials after they have been entered, clicking Clear, will remove them completely from the application.
