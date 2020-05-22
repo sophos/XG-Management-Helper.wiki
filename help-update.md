@@ -1,0 +1,1 @@
+This action causes the application to check again for a new update. If one is found, the user will be asked if they wish to download it. 
