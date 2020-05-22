@@ -32,7 +32,7 @@
   * [Check Status](action-capcha-check-status)
   * [Enable](action-capcha-vpn-enable)
   * [Disable](action-capcha-vpn-disable)
-* Manditory Password Reset
+* Mandatory Password Reset
   * [Check Status](action-password-reset-popup-check)
   * [Disable Pop-Up](action-password-reset-popup-disable)
 
