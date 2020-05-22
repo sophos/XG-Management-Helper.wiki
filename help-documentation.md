@@ -1,0 +1,1 @@
+Opens this wiki in a new browser window.
