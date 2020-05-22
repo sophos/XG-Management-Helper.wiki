@@ -1,0 +1,1 @@
+This option closes the application. You will not be prompted to save anything before exiting as all data entered is always automatically saved. 
