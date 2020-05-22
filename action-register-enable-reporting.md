@@ -1,0 +1,1 @@
+This action will attempt to register firewalls to Sophos Central, then enable Central Firewall Reporting. If successful, firewalls will appear in Sophos Central, pending approval. 
