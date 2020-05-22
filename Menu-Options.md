@@ -1,29 +1,40 @@
 # File Menu
-* Import Firewall List
-* Backup Application Key
-* Exit
+* [Import Firewall List](file/import)
+* [Backup Application Key](file/backupKey)
+* [Exit](file/exit)
 # Edit Menu
-* Add Firewall(s)
-* Set Central Credentials
-* Trust Initial SSH Fingerprint
-### Double-Click Action
-* Open WebAdmin (and copy password to clipboard)
-* Edit Firewall Settings
-* Auto-Check Status
-* Delete Selected
+* [Add Firewall\(s\)](edit/add)
+* [Set Central Credentials](edit/setCentralCreds)
+* [Trust Initial SSH Fingerprint](edit/trustSSHFingerprint)
+* Double-Click Action
+  * [Open WebAdmin \(and copy password to clipboard\)](edit/double-click/open)
+  * [Edit Firewall Settings](edit/double-click/edit)
+* [Auto-Check Status](edit/auto-check)
+* [Delete Selected](edit/delete-selected)
 # View Menu
-* Password Change Logs
-* Application Logs
+* [Password Change Logs](view/password-change-logs)
+* [Application Logs](view/application-logs)
 # Action Menu
-* Status Check
-* Install Any Available Hotfixes
-* Register To Central & Enable CM + CFR
-### Sophos Central Registration Tasks
-* Register and Enable Central Management
-* Register and Enable Central Reporting
-* De-Register from Sophos Central
+* [Status Check](action/status-check)
+* [Install Any Available Hotfixes](action/install-hotfixes)
+* [Register To Central & Enable CM + CFR](action/register-enable-all)
+* Sophos Central Registration Tasks
+   * [Register and Enable Central Management](action/regster-enable-management)
+   * [Register and Enable Central Reporting](action/register-enable-reporting)
+   * [De-Register from Sophos Central](action/deregister)
+* [Bulk Change "admin" Password](action/bulk-change-admin-password)
+* Local User Passwords
+  * [Check passwords older than Apr 25 2020](action/check-older-passwords)
+  * [Add Token to older user passwords](action/add-password-token)
+* CAPCHA on VPN Zone
+  * [Check Status](action/capcha-check-status)
+  * [Enable](action/capcha-vpn-enable)
+  * [Disable](action/capcha-vpn-disable)
+* Manditory Password Reset
+  * [Check Status](action/password-reset-popup-check)
+  * [Disable Pop-Up](action/password-reset-popup-disable)
 #Help
-* Documentation
-* Check for Update
-* Report an Issue
-* About this Application
+* [Documentation](help/documentation)
+* [Check for Update](help/update)
+* [Report an Issue](help/report-issue)
+* [About this Application](help-about)
