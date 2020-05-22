@@ -1,0 +1,1 @@
+When this application is used to change the admin password on one or more firewalls, the results are stored in encrypted log files. this option allows the admin to view and optionally delete, any encrypted logs. 
