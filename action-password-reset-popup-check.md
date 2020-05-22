@@ -1,0 +1,1 @@
+In a recent XG update, a notice is shown to firewall admin accounts whose credentials may have been compromised. This popup message requires them to change their credentials, though in some cases, it may have been shown even after credentials were updated. This action allows admins to check whether the notification is enabled or not.
