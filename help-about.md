@@ -1,0 +1,1 @@
+About opens an about page, showing version, company, and author info about this application. 
