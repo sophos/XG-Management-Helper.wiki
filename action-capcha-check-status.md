@@ -1,0 +1,1 @@
+In a recent update, XG firewall added a CAPCHA that is presented on logins to WebAdmin and the User Portal, coming from the WAN or VPN zones. This action allows admins to check if CAPCHA enforcement is enabled on the VPN zone.
