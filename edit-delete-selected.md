@@ -1,0 +1,1 @@
+When at least one item is checked in the firewalls list, this option will delete all selected firewalls, after user confirmation is received. 
