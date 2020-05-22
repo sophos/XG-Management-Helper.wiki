@@ -1,0 +1,1 @@
+Application activity is logged per firewall to plain-text logs. this option will open the logging folder, so admins may view any application logs in the text viewer of their choice. 
